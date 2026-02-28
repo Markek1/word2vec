@@ -1,0 +1,6 @@
+runs/
+*.npz
+text8.txt
+text8.zip
+__pycache__/
+venv/
